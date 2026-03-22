@@ -48,7 +48,7 @@ export default function Navbar() {
           style={{ height: "4.5rem", maxWidth: "1200px", padding: "0 2rem" }}
         >
           {/* Logo */}
-          <Link href="/" className="flex items-center" style={{ gap: "0.15rem" }}>
+          <Link href="/" className="flex items-center" style={{ gap: "0.25rem" }}>
             <Image
               src="/images/logo-icon.png"
               alt="Humble Royals Foundation logo"

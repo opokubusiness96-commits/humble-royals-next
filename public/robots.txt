@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://humble-royals.org/sitemap.xml
